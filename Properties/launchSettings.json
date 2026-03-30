@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "kaizen": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
